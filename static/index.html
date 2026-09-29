@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InfoStream · 信息瀑布</title>
+    <link rel="stylesheet" href="/static/styles.css?v=20260923-window-overlay-v1" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <button class="brand home-link" id="home-button" type="button" aria-label="回到首页" title="回到首页">
+          <img class="brand-logo" src="/static/assets/infostream-logo.png?v=20260923-gradient-v1" alt="" />
+          <div>
+            <div class="brand-name">InfoStream</div>
+            <div class="brand-subtitle">个人信息流工作台</div>
+          </div>
+        </button>
+
+        <div class="sidebar-section info-section">
+          <button class="sidebar-label sidebar-section-toggle" id="info-panel-toggle" type="button" aria-expanded="true">
+            <span>信息池</span><span class="sidebar-section-caret">⌄</span>
+          </button>
+          <div class="sidebar-section-content">
+            <button class="nav-button active" data-status="pending"><span>待评分</span><span class="count" id="count-pending">0</span></button>
+            <button class="nav-button" data-status="scored"><span>已评分</span><span class="count" id="count-scored">0</span></button>
+            <button class="nav-button" data-status="all"><span>全部候选</span><span class="count" id="count-total">0</span></button>
+            <button class="nav-button" data-status="keep"><span>已保留</span><span class="count" id="count-keep">0</span></button>
+            <button class="nav-button" data-status="watch"><span>观察中</span><span class="count" id="count-watch">0</span></button>
+            <button class="nav-button" data-status="discard"><span>过滤库</span><span class="count" id="count-discard">0</span></button>
+          </div>
+        </div>
+
+        <div class="sidebar-section view-section">
+          <button class="sidebar-label sidebar-section-toggle" id="view-panel-toggle" type="button" aria-expanded="true">
+            <span>视图</span><span class="sidebar-section-caret">⌄</span>
+          </button>
+          <div class="sidebar-section-content">
+            <button class="nav-button" data-media="images"><span>视觉素材</span><span class="count" id="count-media">0</span></button>
+            <button class="nav-button" data-tone="sensitive"><span>反向警示</span><span class="count tone-count">低权重</span></button>
+          </div>
+        </div>
+
+        <div class="sidebar-section categories-section">
+          <button class="sidebar-label sidebar-section-toggle" id="category-panel-toggle" type="button" aria-expanded="true">
+            <span>内容分类</span><span class="sidebar-section-caret">⌄</span>
+          </button>
+          <div id="category-list" class="category-list"></div>
+        </div>
+
+        <div class="sidebar-section calendar-section">
+          <button class="sidebar-label sidebar-section-toggle" id="calendar-panel-toggle" type="button" aria-expanded="true">
+            <span>日期与筛选</span><span class="sidebar-section-caret">⌄</span>
+          </button>
+          <div id="calendar-panel" class="calendar-panel">
+            <div class="calendar-toolbar">
+              <button id="calendar-prev" class="calendar-nav" type="button" aria-label="上个月">‹</button>
+              <strong id="calendar-month">—</strong>
+              <button id="calendar-next" class="calendar-nav" type="button" aria-label="下个月">›</button>
+            </div>
+            <div class="calendar-weekdays" aria-hidden="true">
+              <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+            </div>
+            <div id="calendar-grid" class="calendar-grid" role="grid" aria-label="按日期筛选"></div>
+            <label class="tag-filter" for="tag-filter">
+              <span>标签</span>
+              <select id="tag-filter" aria-label="按标签筛选">
+                <option value="">全部标签</option>
+              </select>
+            </label>
+            <button id="clear-filters" class="calendar-clear hidden" type="button">清除日期与标签筛选</button>
+          </div>
+        </div>
+
+        <div class="sidebar-section sources-section">
+          <button class="sidebar-label sidebar-section-toggle" id="source-panel-toggle" type="button" aria-expanded="true">
+            <span>来源平台</span><span class="sidebar-section-caret">⌄</span>
+          </button>
+          <div id="source-list" class="source-list"></div>
+        </div>
+
+        <div class="sidebar-bottom">
+          <button class="sidebar-settings-button" id="settings-button" type="button">⚙ <span>设置</span></button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <div class="eyebrow top-eyebrow">COLLECT FIRST · LEARN TOGETHER</div>
+            <h1 id="view-title">信息瀑布</h1>
+            <p class="view-description top-description">快速扫选标题和来源，值得深入的再展开详情。</p>
+          </div>
+          <div class="top-actions">
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换暗色模式"><span class="theme-icon">☾</span><span class="theme-label">暗色</span></button>
+            <button class="secondary-button" id="refresh-button">↻ 刷新</button>
+            <button class="primary-button" id="add-button">＋ 添加条目</button>
+          </div>
+        </header>
+
+        <section class="dashboard-strip">
+          <div class="stat-card">
+            <div class="stat-label">候选总量</div>
+            <div class="stat-value" id="stat-total">0</div>
+            <div class="stat-note">过滤不等于删除</div>
+          </div>
+          <div class="stat-card accent-card">
+            <div class="stat-label">待你判断</div>
+            <div class="stat-value" id="stat-pending">0</div>
+            <div class="stat-note">评分会影响后续排序</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">视觉素材</div>
+            <div class="stat-value" id="stat-media">0</div>
+            <div class="stat-note">图片、截图、界面参考</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">已积累反馈</div>
+            <div class="stat-value" id="stat-feedback">0</div>
+            <div class="stat-note">小步调整，可解释</div>
+          </div>
+        </section>
+
+        <section class="toolbar">
+          <div class="search-wrap" id="search-wrap">
+            <button id="search-toggle" class="search-toggle" type="button" aria-label="打开搜索" title="搜索标题、来源或标签">⌕</button>
+            <input id="search-input" type="search" placeholder="搜索标题、来源、标签……" aria-label="搜索标题、来源或标签" />
+          </div>
+          <div class="toolbar-hint"><span class="hint-dot"></span>默认隐藏政治与煽动性内容</div>
+        </section>
+
+        <section id="empty-state" class="empty-state hidden">
+          <div class="empty-orb">◌</div>
+          <h2>这里还没有条目</h2>
+          <p>可以先导入候选池 JSON，或添加一条信息测试评分流程。</p>
+          <button class="primary-button" id="empty-add-button">添加第一条</button>
+        </section>
+
+        <section id="feed" class="feed"></section>
+
+        <nav id="pagination" class="pagination hidden" aria-label="信息瀑布分页">
+          <span id="page-summary" class="page-summary"></span>
+          <div class="page-controls">
+            <label class="page-size-label" for="page-size">每页</label>
+            <select id="page-size" aria-label="每页显示条数">
+              <option value="10">10</option>
+              <option value="20" selected>20</option>
+              <option value="50">50</option>
+              <option value="100">100</option>
+            </select>
+            <button id="page-prev" class="page-button" type="button" aria-label="上一页">‹</button>
+            <span id="page-current" class="page-current"></span>
+            <button id="page-next" class="page-button" type="button" aria-label="下一页">›</button>
+          </div>
+        </nav>
+
+        <section id="weight-callout" class="weight-callout hidden">
+          <div class="callout-icon">✦</div>
+          <div>
+            <strong>权重正在学习</strong>
+            <span id="weight-text">你的评分会逐步改变来源、主题和媒体类型的排序。</span>
+          </div>
+          <button id="show-weights" class="text-button">查看变化</button>
+        </section>
+
+        <footer class="main-footer">
+          <span>InfoStream MVP · 候选信息只做状态变化，不物理删除</span>
+          <span id="last-updated"></span>
+        </footer>
+      </main>
+    </div>
+
+    <dialog id="item-dialog" class="modal item-modal">
+      <article class="modal-card item-preview-card">
+        <div class="modal-header">
+          <div>
+            <div class="eyebrow">COLLECTED EXCERPT</div>
+            <h2 id="preview-title">信息摘录</h2>
+          </div>
+          <button type="button" class="close-button" data-close="item-dialog">×</button>
+        </div>
+        <div id="preview-source" class="preview-source"></div>
+        <div id="preview-category" class="preview-category"></div>
+        <p id="preview-summary" class="preview-summary"></p>
+        <section id="preview-interpretation" class="preview-interpretation hidden">
+          <div class="interpretation-header">
+            <div>
+              <span class="interpretation-eyebrow">AI READING</span>
+              <strong>AI 解读</strong>
+            </div>
+            <button id="interpret-button" type="button" class="secondary-button">重新生成</button>
+          </div>
+          <p class="interpretation-note">基于当前摘录的结构化初读，先区分事实、可能含义和待核验线索。</p>
+          <div id="interpretation-body" class="interpretation-body"></div>
+        </section>
+        <div id="preview-media" class="preview-media"></div>
+        <div id="preview-tags" class="preview-tags"></div>
+        <div class="preview-meta">
+          <div><span>互动</span><strong id="preview-engagement">—</strong></div>
+          <div><span>核验</span><strong id="preview-verification">—</strong></div>
+        </div>
+        <div class="preview-reason">
+          <span>为什么出现</span>
+          <p id="preview-reason-text">—</p>
+        </div>
+        <div class="modal-actions preview-actions">
+          <a id="preview-original" class="secondary-button" target="_blank" rel="noreferrer">打开原文 ↗</a>
+          <button type="button" class="primary-button" data-close="item-dialog">关闭</button>
+        </div>
+      </article>
+    </dialog>
+
+    <dialog id="add-dialog" class="modal">
+      <form method="dialog" id="add-form" class="modal-card">
+        <div class="modal-header">
+          <div>
+            <div class="eyebrow">MANUAL CAPTURE</div>
+            <h2>添加候选信息</h2>
+          </div>
+          <button type="button" class="close-button" data-close="add-dialog">×</button>
+        </div>
+        <label>标题<input name="title" required placeholder="输入标题或一句话主题" /></label>
+        <label>来源<input name="source" placeholder="例如：X · AI / 知乎 / TrendForce" value="手动添加" /></label>
+        <label>原始链接<input name="url" type="url" placeholder="https://……" /></label>
+        <label>摘要<textarea name="summary" rows="3" placeholder="只写中性摘要，不必先判断价值"></textarea></label>
+        <label>标签<input name="tags" placeholder="AI, 视觉参考, 新鲜事物" /></label>
+        <label>图片预览 URL（可选）<input name="media_url" type="url" placeholder="图片直接链接或本地 /static/ 路径" /></label>
+        <div class="modal-actions">
+          <button type="button" class="secondary-button" data-close="add-dialog">取消</button>
+          <button type="submit" class="primary-button">加入候选池</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="weights-dialog" class="modal">
+      <div class="modal-card weights-card">
+        <div class="modal-header">
+          <div>
+            <div class="eyebrow">EXPLAINABLE LEARNING</div>
+            <h2>最近的权重变化</h2>
+          </div>
+          <button type="button" class="close-button" data-close="weights-dialog">×</button>
+        </div>
+        <p class="modal-intro">每次反馈只做小幅调整。权重越高，相关来源或标签越容易靠前；负值代表近期被你降权。</p>
+        <div id="weights-list" class="weights-list"></div>
+      </div>
+    </dialog>
+
+    <dialog id="settings-dialog" class="modal settings-modal">
+      <form id="settings-form" class="modal-card settings-card">
+        <div class="modal-header">
+          <div>
+            <div class="eyebrow">SETTINGS</div>
+            <h2>设置</h2>
+          </div>
+          <button type="button" class="close-button" data-close="settings-dialog">×</button>
+        </div>
+        <div class="settings-layout">
+          <nav class="settings-nav" aria-label="设置分类">
+            <button class="settings-nav-item active" type="button" aria-current="page">显示设置</button>
+            <p class="settings-nav-note">后续设置分类会继续放在这里。</p>
+          </nav>
+          <section class="settings-panel" aria-labelledby="display-settings-title">
+            <div class="settings-panel-heading">
+              <h3 id="display-settings-title">显示设置</h3>
+              <p>针对当前设备调整阅读密度。设置只保存在本机浏览器，不会影响采集数据。</p>
+            </div>
+            <label for="settings-font">字体
+              <select id="settings-font" name="font">
+                <option value="system">系统无衬线（推荐）</option>
+                <option value="pingfang">苹方 / Hiragino</option>
+                <option value="serif">宋体 / 衬线</option>
+                <option value="mono">等宽字体</option>
+              </select>
+            </label>
+            <label for="settings-body-size">正文大小
+              <select id="settings-body-size" name="bodySize">
+                <option value="12">小 · 12px</option>
+                <option value="13">标准 · 13px</option>
+                <option value="15">舒适 · 15px</option>
+                <option value="17">大字 · 17px</option>
+                <option value="19">特大 · 19px</option>
+              </select>
+            </label>
+            <label for="settings-title-size">标题大小
+              <select id="settings-title-size" name="titleSize">
+                <option value="30">紧凑 · 30px</option>
+                <option value="34">标准 · 34px</option>
+                <option value="38">醒目 · 38px</option>
+                <option value="42">大标题 · 42px</option>
+              </select>
+            </label>
+            <label for="settings-menu-size">菜单栏大小
+              <select id="settings-menu-size" name="menuSize">
+                <option value="11">小 · 11px</option>
+                <option value="12">标准 · 12px</option>
+                <option value="13">清晰 · 13px</option>
+                <option value="14">大字 · 14px</option>
+              </select>
+            </label>
+            <div class="settings-preview"><span>预览</span><strong>正文示例 · 信息瀑布</strong><p>调整后可以更舒适地阅读摘录内容。</p></div>
+            <div class="modal-actions settings-actions">
+              <button id="settings-reset" type="button" class="secondary-button">恢复默认</button>
+              <button type="submit" class="primary-button">完成</button>
+            </div>
+          </section>
+        </div>
+      </form>
+    </dialog>
+
+    <template id="item-template">
+      <article class="item-card">
+        <div class="card-topline">
+          <div class="source-line"><span class="source-badge"></span><span class="source-platform"></span><span class="separator">·</span><span class="item-time"></span></div>
+          <div class="card-actions-top"><span class="tone-badge"></span><span class="rank-pill"></span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-copy">
+            <div class="item-kicker"><span class="item-category"></span></div>
+            <a class="item-title" target="_blank" rel="noreferrer"></a>
+            <div class="item-author"></div>
+            <p class="item-summary"></p>
+            <div class="tag-list"></div>
+            <div class="item-meta"></div>
+          </div>
+          <div class="media-preview hidden"></div>
+        </div>
+        <div class="item-details hidden">
+          <div class="detail-verification"></div>
+          <div class="why-line"><span class="why-icon">✦</span><span class="why-text"></span></div>
+        </div>
+        <div class="card-bottom">
+          <div class="rating" aria-label="评分 0 到 5 分">
+            <span class="rating-label">价值</span>
+            <button class="star-button" data-score="0">0</button>
+            <button class="star-button" data-score="1">1</button>
+            <button class="star-button" data-score="2">2</button>
+            <button class="star-button" data-score="3">3</button>
+            <button class="star-button" data-score="4">4</button>
+            <button class="star-button" data-score="5">5</button>
+          </div>
+          <div class="decision-actions">
+            <button class="details-button" type="button">详情 <span aria-hidden="true">›</span></button>
+            <button class="mini-button keep-button" data-action="keep">保留</button>
+            <button class="mini-button watch-button" data-action="watch">观察</button>
+            <button class="mini-button merge-button" data-action="merge">合并</button>
+            <button class="mini-button discard-button" data-action="discard">过滤</button>
+          </div>
+        </div>
+        <div class="reason-row hidden"><input class="reason-input" placeholder="可选：告诉我为什么，这会影响后续权重" /><button class="save-reason">记录理由</button></div>
+      </article>
+    </template>
+
+    <script src="/static/app.js?v=20260920-platform-source-v3"></script>
+  </body>
+</html>

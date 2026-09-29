@@ -1,0 +1,8 @@
+data/
+desktop/build/
+hardware-monitor/
+private/
+*.icns
+threadline-data-*-backup.json
+__pycache__/
+.DS_Store

@@ -1,0 +1,1176 @@
+{
+  "version": 1,
+  "filters": {
+    "block_terms": {
+      "zh": [
+        "时政",
+        "政治斗争",
+        "党争",
+        "选举",
+        "大选",
+        "外交",
+        "军事",
+        "战争",
+        "地缘政治",
+        "政坛",
+        "政客",
+        "领导人",
+        "总统",
+        "总理",
+        "议会",
+        "国会",
+        "外交部",
+        "军方",
+        "武装冲突"
+      ],
+      "en": [
+        "politics",
+        "political",
+        "diplomacy",
+        "military",
+        "war",
+        "election",
+        "geopolitics",
+        "politician",
+        "president",
+        "prime minister",
+        "parliament",
+        "congress",
+        "armed conflict"
+      ]
+    },
+    "source_terms": {
+      "rss": {
+        "zh": [
+          "折扣码",
+          "优惠码",
+          "促销",
+          "优惠券",
+          "抗议",
+          "示威",
+          "左翼",
+          "右翼",
+          "性别对立",
+          "男女对立",
+          "仇恨",
+          "种族",
+          "枪击",
+          "暴力",
+          "谋杀",
+          "移民",
+          "难民",
+          "罢工",
+          "骚乱",
+          "激进",
+          "性侵",
+          "强奸"
+        ],
+        "en": [
+          "trump",
+          "biden",
+          "putin",
+          "zelensky",
+          "gaza",
+          "ukraine",
+          "russia",
+          "israel",
+          "iran",
+          "immigration",
+          "protest",
+          "protester",
+          "activist",
+          "leftist",
+          "right-wing",
+          "gender war",
+          "culture war",
+          "partisan",
+          "civil unrest",
+          "governor",
+          "terrorist",
+          "terrorism",
+          "racial",
+          "racism",
+          "sexist",
+          "refugee",
+          "riot",
+          "public lands",
+          "senate",
+          "democrat",
+          "republican",
+          "crime",
+          "scandal",
+          "task force",
+          "kill switch",
+          "antitrust",
+          "lawsuit",
+          "accords",
+          "bioweapon",
+          "bioweapons",
+          "extinction risk",
+          "ai doom",
+          "doom debate",
+          "promo code",
+          "coupon",
+          "porn",
+          "explicit sexual",
+          "graphic violence",
+          "sexual assault",
+          "rape",
+          "extremist",
+          "murder",
+          "violence"
+        ]
+      },
+      "reddit": {
+        "zh": [
+          "外交",
+          "军事",
+          "战争",
+          "政治",
+          "选举"
+        ],
+        "en": [
+          "trump",
+          "biden",
+          "putin",
+          "zelensky",
+          "gaza",
+          "ukraine",
+          "russia",
+          "israel",
+          "iran",
+          "immigration",
+          "protest",
+          "protester",
+          "activist",
+          "leftist",
+          "right-wing",
+          "gender war",
+          "culture war",
+          "partisan",
+          "civil unrest",
+          "governor",
+          "porn",
+          "nsfw",
+          "sexual",
+          "violence"
+        ]
+      },
+      "hackernews": {
+        "zh": [
+          "外交",
+          "军事",
+          "战争",
+          "政治",
+          "选举"
+        ],
+        "en": [
+          "trump",
+          "biden",
+          "putin",
+          "zelensky",
+          "gaza",
+          "ukraine",
+          "russia",
+          "israel",
+          "iran",
+          "immigration",
+          "protest",
+          "protester",
+          "activist",
+          "leftist",
+          "right-wing",
+          "gender war",
+          "culture war",
+          "partisan",
+          "civil unrest",
+          "governor"
+        ]
+      },
+      "x": {
+        "zh": [],
+        "en": []
+      },
+      "zhihu": {
+        "zh": [
+          "特朗普",
+          "格陵兰",
+          "亚运会开幕式",
+          "男篮",
+          "男乒",
+          "旗手",
+          "名古屋亚运"
+        ],
+        "en": []
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "finance",
+      "label": "金融",
+      "description": "市场、利率、债券与宏观数据",
+      "keywords": [
+        "金融",
+        "股票",
+        "股市",
+        "油运股",
+        "资源类",
+        "航运",
+        "资产",
+        "市场观点",
+        "债券",
+        "垃圾债",
+        "收益率",
+        "利率",
+        "国债",
+        "sofr",
+        "fred",
+        "treasury",
+        "nasdaq",
+        "s&p",
+        "标普",
+        "通胀",
+        "失业",
+        "就业",
+        "原油",
+        "宏观",
+        "market",
+        "yield",
+        "bond",
+        "equity",
+        "stock",
+        "polymarket",
+        "us100",
+        "fdv",
+        "牛市"
+      ],
+      "priority": 7
+    },
+    {
+      "id": "appearance",
+      "label": "颜值",
+      "description": "人物形象、穿搭与外在审美观察",
+      "keywords": [
+        "颜值",
+        "长相",
+        "容貌",
+        "穿搭",
+        "妆容",
+        "化妆",
+        "模特",
+        "网红",
+        "写真",
+        "人像",
+        "身材",
+        "泳装",
+        "比基尼",
+        "lookbook",
+        "swimsuit",
+        "bikini",
+        "influencer",
+        "fashion model",
+        "photo model",
+        "runway model",
+        "fitness model",
+        "健身",
+        "游泳",
+        "fitness",
+        "swimming",
+        "帅",
+        "美人",
+        "beauty",
+        "fashion",
+        "makeup",
+        "portrait"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "aesthetics",
+      "label": "美学",
+      "description": "设计、视觉、界面与创作",
+      "keywords": [
+        "美学",
+        "审美",
+        "设计",
+        "视觉",
+        "界面",
+        "ui",
+        "ux",
+        "图片",
+        "摄影",
+        "插画",
+        "艺术",
+        "创作",
+        "图像",
+        "生成图"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "tech",
+      "label": "技术",
+      "description": "软件、硬件、开发与研究",
+      "keywords": [
+        "技术",
+        "编程",
+        "软件",
+        "硬件",
+        "芯片",
+        "cpu",
+        "gpu",
+        "开发",
+        "代码",
+        "github",
+        "arxiv",
+        "开源",
+        "数据库",
+        "api",
+        "web",
+        "2nm"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "news",
+      "label": "新闻",
+      "description": "媒体报道与公共信息",
+      "keywords": [
+        "新闻",
+        "报道",
+        "媒体",
+        "通讯社",
+        "press release",
+        "associated press",
+        "reuters",
+        "breaking news"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "ai",
+      "label": "AI",
+      "description": "人工智能、模型、智能体与编程助手",
+      "keywords": [
+        "人工智能",
+        "ai",
+        "大模型",
+        "语言模型",
+        "language model",
+        "llm",
+        "agent",
+        "智能体",
+        "vibe coding",
+        "codex",
+        "prompt",
+        "mcp",
+        "claude",
+        "openai",
+        "anthropic",
+        "qwen"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "emerging",
+      "label": "新鲜事物",
+      "description": "新产品、新趋势和新出现的实践",
+      "keywords": [
+        "新鲜",
+        "新生",
+        "新产品",
+        "发布",
+        "上线",
+        "launch",
+        "release",
+        "startup",
+        "趋势",
+        "emerging",
+        "新工具"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "other",
+      "label": "杂项",
+      "description": "暂时无法稳定归类的内容",
+      "keywords": [],
+      "priority": 0
+    }
+  ],
+  "scan": {
+    "tracks": [
+      {
+        "id": "finance",
+        "label": "金融与宏观",
+        "mode": "fixed",
+        "reason": "用户明确要求持续观察金融数据、利率、信用和宏观日历。"
+      },
+      {
+        "id": "emerging",
+        "label": "新鲜事物雷达",
+        "mode": "fixed",
+        "reason": "保留开放式发现配额，避免只围绕已知偏好搜集。"
+      },
+      {
+        "id": "ai",
+        "label": "AI 与 Agent",
+        "mode": "adaptive",
+        "reason": "根据用户对模型、工具、工作流和 Agent 的反馈调整优先级。"
+      },
+      {
+        "id": "tech",
+        "label": "技术与开源",
+        "mode": "adaptive",
+        "reason": "根据用户对软件、硬件、研究和开发工具的反馈调整优先级。"
+      },
+      {
+        "id": "aesthetics",
+        "label": "视觉与美学",
+        "mode": "adaptive",
+        "reason": "保留图片、界面和设计参考，但不因为单次反馈完全关闭。"
+      },
+      {
+        "id": "news",
+        "label": "新闻与社会观察",
+        "mode": "signal",
+        "reason": "保留能反映趋势、风险机制或现实影响的中性线索。"
+      }
+    ],
+    "source_priorities": [
+      {
+        "source": "X",
+        "priority": "primary",
+        "suggested_share": 0.42,
+        "per_scan_cap": 160,
+        "mode": "logged-in-browser",
+        "reason": "优先读取用户已登录的为你推荐、列表和主题流，保留 AI 视觉、技术、金融和社会观察线索。"
+      },
+      {
+        "source": "知乎",
+        "priority": "primary",
+        "suggested_share": 0.34,
+        "per_scan_cap": 120,
+        "mode": "logged-in-browser",
+        "reason": "重点读取推荐、热榜和高互动回答，作为进一步研究的线索入口。"
+      },
+      {
+        "source": "Reddit",
+        "priority": "primary",
+        "suggested_share": 0.22,
+        "per_scan_cap": 80,
+        "mode": "public-community",
+        "reason": "重点观察 AI、开源、视觉创作、独立开发和新产品等社区讨论。"
+      },
+      {
+        "source": "Hacker News",
+        "priority": "supplement",
+        "suggested_share": 0.02,
+        "per_scan_cap": 3,
+        "mode": "public-community",
+        "reason": "只保留少量高信号技术和新生事物帖子，不再用 Hacker News 批量填充信息池。"
+      }
+    ],
+    "exploration": {
+      "enabled": true,
+      "suggested_share": 0.2,
+      "description": "每轮至少保留一部分新来源、新标签、小众项目和未出现过的工作流，避免推荐系统自我收窄。"
+    },
+    "collection_rules": [
+      "搜集前先读取本策略；权重改变来源和主题优先级，不替代来源覆盖。",
+      "金融与宏观、新鲜事物雷达属于固定监测项。",
+      "社区平台优先顺序为 X、知乎、Reddit；Hacker News 只做少量补充。",
+      "单轮 Hacker News 建议不超过 3 条，只做极少量补充，不得用 Hacker News 批量填满目标数量。",
+      "社区平台内容先作为信号保存，明确标注待核实。",
+      "负权重只表示少搜、少排前，不表示删除或永久跳过。",
+      "涉及用户明确排除的政治、军事、外交和煽动性内容，继续按和谐度规则处理。"
+    ]
+  },
+  "sources": {
+    "platform_aliases": [
+      {
+        "canonical": "Hacker News",
+        "aliases": [
+          "hacker news",
+          "show hn"
+        ]
+      },
+      {
+        "canonical": "Reddit",
+        "aliases": [
+          "reddit"
+        ]
+      },
+      {
+        "canonical": "知乎",
+        "aliases": [
+          "知乎"
+        ]
+      },
+      {
+        "canonical": "雪球",
+        "aliases": [
+          "雪球"
+        ]
+      },
+      {
+        "canonical": "Telegram",
+        "aliases": [
+          "telegram"
+        ]
+      },
+      {
+        "canonical": "X",
+        "aliases": [
+          "x",
+          "x.com",
+          "twitter"
+        ]
+      },
+      {
+        "canonical": "Federal Reserve",
+        "aliases": [
+          "federal reserve",
+          "fomc"
+        ]
+      },
+      {
+        "canonical": "FRED",
+        "aliases": [
+          "fred"
+        ]
+      },
+      {
+        "canonical": "U.S. Treasury",
+        "aliases": [
+          "treasury"
+        ]
+      },
+      {
+      "canonical": "AP",
+      "aliases": [
+        "associated press",
+        "ap"
+        ]
+      },
+      {
+        "canonical": "Reuters",
+        "aliases": [
+          "reuters"
+        ]
+      },
+      {
+        "canonical": "Financial Times",
+        "aliases": [
+          "financial times"
+        ]
+      },
+      {
+        "canonical": "Bloomberg",
+        "aliases": [
+          "bloomberg"
+        ]
+      },
+      {
+        "canonical": "arXiv",
+        "aliases": [
+          "arxiv"
+        ]
+      },
+      {
+        "canonical": "GitHub",
+        "aliases": [
+          "github"
+        ]
+      },
+      {
+        "canonical": "OpenAI",
+        "aliases": [
+          "openai"
+        ]
+      },
+      {
+        "canonical": "Anthropic",
+        "aliases": [
+          "anthropic"
+        ]
+      }
+    ]
+  },
+  "interpretation": {
+    "templates": {
+      "finance": {
+        "oil_and_rates": "油价与长端利率压力同时缓和时，通常有利于成长股估值和短线风险偏好修复；这只是方向性解释，不等于因果已经被证明。",
+        "rates": "利率或债券收益率的变化会影响股票估值与融资条件，重点应看变化速度、绝对水平以及是否连续，而不是单日方向。",
+        "oil": "油价变化同时影响通胀预期、运输成本和能源板块盈利，需结合利率与风险偏好判断，而不能只看油价本身。",
+        "fallback": "这是一条金融市场线索，当前更适合用来建立变量之间的观察关系，不宜直接当成交易结论。",
+        "relative_growth": "成长股或纳指相对更强，说明本次市场反应可能对估值和风险偏好更敏感，但仍需要后续交易日确认。"
+      },
+      "finance_watch": [
+        "美国10年期国债收益率：看是否继续回落，以及期限利差是否同步改善。",
+        "高收益债有效收益率与 HY OAS：看信用压力是否与股市反弹同向缓和。",
+        "原油、美元与 VIX：用来交叉观察通胀压力和风险偏好是否延续。",
+        "纳指相对标普500的强弱：观察成长股反弹是否具有持续性。"
+      ],
+      "finance_caution": [
+        "摘要中的变量联系是观察框架，不是严格的因果证明。",
+        "单日上涨或收益率回落可能只是技术性反弹，建议至少观察后续1–3个交易日。",
+        "本解读不构成投资建议，具体数值仍应与行情终值和原始数据交叉核对。"
+      ],
+      "technology": {
+        "intro": "这条信息更像是新产品、技术路线或实践方式的早期信号，价值在于判断它是否会改变工作流，而不只是追逐发布标题。",
+        "watch": [
+          "原始发布方与可复现实例。",
+          "许可、价格、可用地区和后续更新。",
+          "是否出现独立用户验证，而不只是宣传指标。"
+        ],
+        "caution": [
+          "早期信息可能只代表演示效果，不能替代实际试用。",
+          "社区讨论和热度不等于长期价值。"
+        ],
+        "ai_focus": "优先关注真实可用性：能力边界、成本、上下文、稳定性以及是否能融入现有工具链。"
+      },
+      "visual": {
+        "intro": "这条信息适合作为视觉、构图、色彩或风格参考，判断重点是能否迁移到自己的创作，而不是把它当成事实性新闻。",
+        "watch": [
+          "主体、构图、光线、色彩和材质中最可复用的元素。",
+          "原图授权、来源稳定性和是否能直接打开。"
+        ],
+        "caution": [
+          "视觉参考不代表事实背书；平台图片也可能经过生成、剪辑或二次传播。"
+        ]
+      },
+      "general": {
+        "intro": "当前摘录提供了一个待判断线索，先保留事实与来源，再决定是否值得深入，不急于给出结论。",
+        "watch": [
+          "来源是否稳定、可追溯。",
+          "是否有独立来源或原始材料交叉验证。"
+        ],
+        "caution": [
+          "当前信息可能不完整，建议先查看摘录和来源，再决定保留或过滤。"
+        ]
+      },
+      "common": {
+        "disclaimer": "基于当前已收集的摘录、标签和来源生成；不替代原文核验。"
+      }
+    }
+  },
+  "paths": {
+    "database": "data/infostream-live.db",
+    "feedback_log": "data/feedback.md",
+    "candidate_dir": "data/candidates"
+  },
+  "connectors": {
+    "reddit": {
+      "subreddits": [
+        "LocalLLaMA",
+        "MachineLearning",
+        "StableDiffusion",
+        "artificial",
+        "SideProject",
+        "SaaS",
+        "design",
+        "photography"
+      ],
+      "user_agent": {
+        "platform": "web",
+        "app_id": "InfoStream",
+        "version": "1.0",
+        "username": "your_reddit_username"
+      },
+      "per_subreddit": 20,
+      "max_items": 80
+    },
+    "hackernews": {
+      "id_limit": 60,
+      "max_items": 3
+    },
+    "rss": {
+      "feeds": [
+        {
+          "source": "Hacker News · Front Page",
+          "url": "https://news.ycombinator.com/rss",
+          "tags": [
+            "技术",
+            "AI",
+            "新鲜事物"
+          ],
+          "kind": "community",
+          "limit": 2
+        },
+        {
+          "source": "arXiv · AI",
+          "url": "https://export.arxiv.org/rss/cs.AI",
+          "tags": [
+            "AI",
+            "研究",
+            "新鲜事物"
+          ],
+          "kind": "arxiv",
+          "limit": 35
+        },
+        {
+          "source": "arXiv · Language",
+          "url": "https://export.arxiv.org/rss/cs.CL",
+          "tags": [
+            "AI",
+            "语言模型",
+            "研究"
+          ],
+          "kind": "arxiv",
+          "limit": 35
+        },
+        {
+          "source": "arXiv · Machine Learning",
+          "url": "https://export.arxiv.org/rss/cs.LG",
+          "tags": [
+            "AI",
+            "机器学习",
+            "研究"
+          ],
+          "kind": "arxiv",
+          "limit": 35
+        },
+        {
+          "source": "arXiv · Software Engineering",
+          "url": "https://export.arxiv.org/rss/cs.SE",
+          "tags": [
+            "技术",
+            "编程",
+            "研究"
+          ],
+          "kind": "arxiv",
+          "limit": 35
+        },
+        {
+          "source": "arXiv · Computer Vision",
+          "url": "https://export.arxiv.org/rss/cs.CV",
+          "tags": [
+            "AI",
+            "视觉",
+            "研究"
+          ],
+          "kind": "arxiv",
+          "limit": 35
+        },
+        {
+          "source": "arXiv · Human Computer Interaction",
+          "url": "https://export.arxiv.org/rss/cs.HC",
+          "tags": [
+            "技术",
+            "界面",
+            "美学",
+            "研究"
+          ],
+          "kind": "arxiv",
+          "limit": 30
+        },
+        {
+          "source": "arXiv · Statistics ML",
+          "url": "https://export.arxiv.org/rss/stat.ML",
+          "tags": [
+            "AI",
+            "数据",
+            "研究"
+          ],
+          "kind": "arxiv",
+          "limit": 30
+        },
+        {
+          "source": "TechCrunch · RSS",
+          "url": "https://techcrunch.com/feed/",
+          "tags": [
+            "科技",
+            "创业",
+            "新鲜事物"
+          ],
+          "kind": "publisher",
+          "limit": 35
+        },
+        {
+          "source": "The Verge · RSS",
+          "url": "https://www.theverge.com/rss/index.xml",
+          "tags": [
+            "科技",
+            "产品",
+            "视觉"
+          ],
+          "kind": "publisher",
+          "limit": 30
+        },
+        {
+          "source": "Ars Technica · RSS",
+          "url": "https://feeds.arstechnica.com/arstechnica/index",
+          "tags": [
+            "技术",
+            "科学",
+            "硬件"
+          ],
+          "kind": "publisher",
+          "limit": 30
+        },
+        {
+          "source": "WIRED · RSS",
+          "url": "https://www.wired.com/feed/rss",
+          "tags": [
+            "科技",
+            "设计",
+            "社会观察"
+          ],
+          "kind": "publisher",
+          "limit": 30
+        },
+        {
+          "source": "MIT Technology Review · RSS",
+          "url": "https://www.technologyreview.com/feed/",
+          "tags": [
+            "科技",
+            "AI",
+            "研究"
+          ],
+          "kind": "publisher",
+          "limit": 30
+        },
+        {
+          "source": "Hugging Face · Blog",
+          "url": "https://huggingface.co/blog/feed.xml",
+          "tags": [
+            "AI",
+            "开源",
+            "模型"
+          ],
+          "kind": "official",
+          "limit": 35
+        },
+        {
+          "source": "GitHub · Blog",
+          "url": "https://github.blog/feed/",
+          "tags": [
+            "技术",
+            "开源",
+            "开发工具"
+          ],
+          "kind": "official",
+          "limit": 35
+        },
+        {
+          "source": "Mozilla · Blog",
+          "url": "https://blog.mozilla.org/en/feed/",
+          "tags": [
+            "技术",
+            "AI",
+            "开源"
+          ],
+          "kind": "official",
+          "limit": 30
+        },
+        {
+          "source": "Google · AI Blog",
+          "url": "https://blog.google/technology/ai/rss/",
+          "tags": [
+            "AI",
+            "产品",
+            "研究"
+          ],
+          "kind": "official",
+          "limit": 35
+        },
+        {
+          "source": "OpenAI · News RSS",
+          "url": "https://openai.com/news/rss.xml",
+          "tags": [
+            "AI",
+            "产品",
+            "研究"
+          ],
+          "kind": "official",
+          "limit": 35
+        },
+        {
+          "source": "Anthropic · News RSS",
+          "url": "https://www.anthropic.com/news/rss.xml",
+          "tags": [
+            "AI",
+            "模型",
+            "安全"
+          ],
+          "kind": "official",
+          "limit": 35
+        },
+        {
+          "source": "Smashing Magazine · RSS",
+          "url": "https://www.smashingmagazine.com/feed/",
+          "tags": [
+            "设计",
+            "界面",
+            "前端"
+          ],
+          "kind": "design",
+          "limit": 35
+        },
+        {
+          "source": "Creative Bloq · RSS",
+          "url": "https://www.creativebloq.com/feeds/all",
+          "tags": [
+            "美学",
+            "视觉",
+            "设计"
+          ],
+          "kind": "design",
+          "limit": 30
+        },
+        {
+          "source": "NASA · Breaking News RSS",
+          "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+          "tags": [
+            "科学",
+            "太空",
+            "新鲜事物"
+          ],
+          "kind": "science",
+          "limit": 30
+        },
+        {
+          "source": "ESA · Space News RSS",
+          "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+          "tags": [
+            "科学",
+            "太空",
+            "新鲜事物"
+          ],
+          "kind": "science",
+          "limit": 30
+        },
+        {
+          "source": "Google News · AI/Agents",
+          "url": "https://news.google.com/rss/search?q=AI%20agents%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "AI",
+            "Agent",
+            "新鲜事物"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 生成式AI",
+          "url": "https://news.google.com/rss/search?q=generative%20AI%20tools%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "AI",
+            "工具",
+            "新鲜事物"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · Vibe Coding",
+          "url": "https://news.google.com/rss/search?q=AI%20coding%20OR%20vibe%20coding%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "AI",
+            "编程",
+            "Vibe Coding"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 开源模型",
+          "url": "https://news.google.com/rss/search?q=open%20source%20LLM%20OR%20open%20weights%20model%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "AI",
+            "开源",
+            "模型"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 开发工具",
+          "url": "https://news.google.com/rss/search?q=developer%20tools%20OR%20software%20release%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "技术",
+            "开发工具",
+            "软件"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 机器人",
+          "url": "https://news.google.com/rss/search?q=robotics%20OR%20humanoid%20robot%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "技术",
+            "机器人",
+            "新鲜事物"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 视觉与设计",
+          "url": "https://news.google.com/rss/search?q=design%20OR%20UI%20UX%20OR%20visual%20culture%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "美学",
+            "视觉",
+            "设计"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 摄影与图像",
+          "url": "https://news.google.com/rss/search?q=photography%20OR%20image%20generation%20OR%20creative%20tools%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "美学",
+            "视觉",
+            "AI图像"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 美股与债券",
+          "url": "https://news.google.com/rss/search?q=stock%20market%20OR%20bonds%20OR%20credit%20spreads%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "金融",
+            "美股",
+            "债券"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 利率与宏观",
+          "url": "https://news.google.com/rss/search?q=Treasury%20yields%20OR%20high%20yield%20bonds%20OR%20interest%20rates%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "金融",
+            "利率",
+            "宏观"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 科技创业",
+          "url": "https://news.google.com/rss/search?q=technology%20startup%20funding%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "科技",
+            "创业",
+            "新鲜事物"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 算力与芯片",
+          "url": "https://news.google.com/rss/search?q=cloud%20computing%20OR%20data%20centers%20OR%20semiconductor%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "技术",
+            "芯片",
+            "算力"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 研究与科学",
+          "url": "https://news.google.com/rss/search?q=science%20research%20innovation%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "科学",
+            "研究",
+            "新鲜事物"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 生产力工具",
+          "url": "https://news.google.com/rss/search?q=productivity%20automation%20apps%20workflow%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "工具",
+            "工作流",
+            "新鲜事物"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 语音视频AI",
+          "url": "https://news.google.com/rss/search?q=AI%20voice%20audio%20video%20tools%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "AI",
+            "语音",
+            "视频"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 中文AI工具",
+          "url": "https://news.google.com/rss/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20%E5%B7%A5%E5%85%B7%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "AI",
+            "中文社区",
+            "工具"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 中文AI编程",
+          "url": "https://news.google.com/rss/search?q=AI%20%E7%BC%96%E7%A8%8B%20Vibe%20Coding%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "AI",
+            "编程",
+            "中文社区"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 中文科技新物",
+          "url": "https://news.google.com/rss/search?q=%E7%A7%91%E6%8A%80%20%E6%96%B0%E4%BA%A7%E5%93%81%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "科技",
+            "新鲜事物",
+            "中文社区"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 中文视觉设计",
+          "url": "https://news.google.com/rss/search?q=%E8%AE%BE%E8%AE%A1%20%E8%A7%86%E8%A7%89%20%E7%BE%8E%E5%AD%A6%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "美学",
+            "视觉",
+            "中文社区"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        },
+        {
+          "source": "Google News · 中文金融",
+          "url": "https://news.google.com/rss/search?q=%E9%87%91%E8%9E%8D%20%E5%80%BA%E5%88%B8%20%E7%BE%8E%E8%82%A1%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+          "tags": [
+            "金融",
+            "美股",
+            "中文社区"
+          ],
+          "kind": "aggregator",
+          "limit": 60
+        }
+      ],
+      "max_age_days": 7,
+      "target": 520
+    },
+    "x": {
+      "resolve_media": false
+    },
+    "zhihu": {
+      "enabled": true
+    }
+  }
+}
